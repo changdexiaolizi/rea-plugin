@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rea-plugin",
+  "version": "1.0.0",
+  "description": "通过本地 REA MCP 服务逆向二进制、网页与安装包，并用证据解释功能实现。",
+  "author": {
+    "name": "WorkBuddy 本地用户"
+  },
+  "homepage": "https://rea.tools",
+  "license": "MIT",
+  "keywords": ["reverse-engineering", "mcp", "rea", "decompilation"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "REA 逆向插件",
+          "en": "REA Reverse Engineering Plugin"
+        },
+        "description": {
+          "zh": "把 REA 逆向引擎接入 WorkBuddy：拆开程序、网页和安装包，找出功能背后的代码与证据。",
+          "en": "Connect the REA engine to WorkBuddy: inspect programs, web apps and packages, and find the code and evidence behind a feature."
+        }
+      },
+      "connectors": [
+        {
+          "id": "rea-plugin.rea",
+          "name": "rea",
+          "displayName": {
+            "zh": "REA 逆向引擎",
+            "en": "REA Engine"
+          },
+          "description": {
+            "zh": "在本机运行 REA 分析服务，提供反编译、网页、脚本与产物分析能力。",
+            "en": "Runs REA locally for decompilation, web, script and artifact analysis."
+          },
+          "provider": "rea"
+        }
+      ]
+    }
+  }
+}
